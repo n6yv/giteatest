@@ -2,7 +2,7 @@
 
 # 🚀 Agentic Development Workflow (v2)
 
-This framework leverages **Superpower Commands** to move from high-level brainstorming to verified code implementation through iterative feedback loops.
+This framework leverages **[Superpowers](https://github.com/obra/superpowers)** to move from high-level brainstorming to verified code implementation through iterative feedback loops.
 
 ---
 
@@ -61,7 +61,4 @@ This framework leverages **Superpower Commands** to move from high-level brainst
 4. **Phase 1 Plan:** `contentservice-phase-1-plan.md`
 5. **First Plan Review:** `contentservice-phase-1-review-1.md`
 6. **Second Plan Review:** `contentservice-phase-1-review-2.md`
-
-Superpowers can be found in GitHub: obra/superpowers
-
 

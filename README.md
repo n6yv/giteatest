@@ -7,6 +7,7 @@ This was the first refactoring exercise, trying to get familiar with the dynamic
 Full documentation and details of the refactoring can be found in docs/plans
 
 For the workflow using the Superpowers agents check out [Workflow](docs/workflow.md)
+
 To understand how we do context window management, see [CWManagement](docs/cwmanagement.md)
 
 
